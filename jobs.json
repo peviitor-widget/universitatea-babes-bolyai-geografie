@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "url": "https://jobs.lever.co/qualysoft/55cd5232-3422-409d-bbfe-6b355858a61e",
+    "title": "Java Developer SBM",
+    "company": "QUALYSOFT INFORMATION TECHNOLOGY SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.563Z",
+    "status": "scraped",
+    "tags": [
+      "Java",
+      "OOP"
+    ],
+    "matchPercentage": 65,
+    "reason": "Folosește direct competența de programare Java la nivel de developer, fără cerințe senior, deși rolul este IT enterprise fără componentă GIS/spațială."
+  }
+]
