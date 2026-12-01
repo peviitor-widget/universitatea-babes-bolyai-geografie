@@ -1,20 +1,36 @@
 [
   {
-    "url": "https://jobs.lever.co/qualysoft/55cd5232-3422-409d-bbfe-6b355858a61e",
-    "title": "Java Developer SBM",
-    "company": "QUALYSOFT INFORMATION TECHNOLOGY SRL",
+    "url": "https://graphein.ro/careers/post-deschis-inginer-geodez",
+    "title": "Post Deschis: Inginer Geodez",
+    "company": "GRAPHEIN INTERNATIONAL S.R.L.",
     "location": [
-      "București",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-11-29T20:57:48.563Z",
+    "date": "2026-12-01T05:37:14.206Z",
     "status": "scraped",
     "tags": [
-      "Java",
-      "OOP"
+      "topografie",
+      "cadastru"
+    ],
+    "matchPercentage": 78,
+    "reason": "Postul de inginer geodez se aliniază direct competențelor de topografie, GPS și cadastru, iar nivelul nu este indicat ca senior."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3446510",
+    "title": "SPECIALIST ÎN MANAGEMENTUL DESEURILOR",
+    "company": "VIVANI SALUBRITATE SA",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.551Z",
+    "status": "scraped",
+    "tags": [
+      "management mediu",
+      "dezvoltare durabilă"
     ],
     "matchPercentage": 65,
-    "reason": "Folosește direct competența de programare Java la nivel de developer, fără cerințe senior, deși rolul este IT enterprise fără componentă GIS/spațială."
+    "reason": "Rolul de specialist în managementul deșeurilor se potrivește parțial cu competențele de mediu și dezvoltare durabilă, iar nivelul de experiență este adecvat."
   }
 ]
