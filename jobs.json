@@ -1,22 +1,5 @@
 [
   {
-    "url": "https://graphein.ro/careers/post-deschis-inginer-geodez",
-    "title": "Post Deschis: Inginer Geodez",
-    "company": "GRAPHEIN INTERNATIONAL S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-01T05:37:14.206Z",
-    "status": "scraped",
-    "tags": [
-      "topografie",
-      "cadastru"
-    ],
-    "matchPercentage": 78,
-    "reason": "Postul de inginer geodez se aliniază direct competențelor de topografie, GPS și cadastru, iar nivelul nu este indicat ca senior."
-  },
-  {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3446510",
     "title": "SPECIALIST ÎN MANAGEMENTUL DESEURILOR",
     "company": "VIVANI SALUBRITATE SA",
@@ -30,7 +13,7 @@
       "management mediu",
       "dezvoltare durabilă"
     ],
-    "matchPercentage": 65,
-    "reason": "Rolul de specialist în managementul deșeurilor se potrivește parțial cu competențele de mediu și dezvoltare durabilă, iar nivelul de experiență este adecvat."
+    "matchPercentage": 62,
+    "reason": "Managementul deșeurilor se încadrează parțial în managementul de mediu, cu experiență sub 3 ani."
   }
 ]
