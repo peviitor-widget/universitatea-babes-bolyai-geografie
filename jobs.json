@@ -1,19 +1,36 @@
 [
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3446510",
-    "title": "SPECIALIST ÎN MANAGEMENTUL DESEURILOR",
-    "company": "VIVANI SALUBRITATE SA",
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
+    "title": "Consultant Fonduri Europene Junior",
+    "company": "NEOTRUST LAND S.R.L.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T20:57:48.551Z",
+    "date": "2026-12-03T17:59:32.063Z",
     "status": "scraped",
     "tags": [
-      "management mediu",
-      "dezvoltare durabilă"
+      "fonduri europene",
+      "management proiecte"
     ],
-    "matchPercentage": 62,
-    "reason": "Managementul deșeurilor se încadrează parțial în managementul de mediu, cu experiență sub 3 ani."
+    "matchPercentage": 63,
+    "reason": "Consultant junior fonduri europene, valoarează competența de coordonare a proiectelor cu finanțare europeană."
+  },
+  {
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
+    "title": "Consultant Fonduri Europene",
+    "company": "NEOTRUST LAND S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.062Z",
+    "status": "scraped",
+    "tags": [
+      "fonduri europene",
+      "management proiecte"
+    ],
+    "matchPercentage": 60,
+    "reason": "Consultant fonduri europene de nivel mediu, potrivire parțială cu competența de proiecte finanțate european."
   }
 ]
